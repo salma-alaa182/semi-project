@@ -333,45 +333,6 @@ footer .footer-content .footer-left .name h6{
     margin-top: 10px;
 }
 
-footer #face:hover{
-    
-    background: linear-gradient(
-        #63AFDB,
-        #6028F1
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-}
-
-footer #youtube:hover{
-      background: linear-gradient(#D3205A, #FF5A5A);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    cursor: pointer;
-}
-
-footer #twit:hover{
-     background: linear-gradient(#65FFEB, #27718A);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    cursor: pointer;
-}
-
-footer #pin:hover{
-    background: linear-gradient(to left, #F6C683, #DE3838);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    cursor: pointer;
-}
-#insta:hover{
-    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    cursor: pointer;
-}
 
 @media (max-width:1023px) {
 
