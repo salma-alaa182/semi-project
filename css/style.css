@@ -1,0 +1,352 @@
+
+
+
+.container{
+    padding: 0 190.4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container i{
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.container i:hover{
+    color:#6a4aa1;
+}
+
+.health{
+     background-image: url("../images/healthy.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat ;
+    background-position: center;
+    background-color: white;
+    width: 100%;
+    height:700px ;
+     text-align: center;
+    color: white;
+}
+
+
+.health h1{
+    font-size: 6rem;
+}
+
+.text-container{
+    width: 400px;
+    text-align: justify;
+    position: relative;
+   top: 100px;
+   left: 800px;
+}
+
+.health .text-container button{
+   padding: 10px 10px;
+  color: #6a4aa1 ;
+  background-color: white;
+  width: 50%;
+  border: none;
+  font-weight: bold;
+  text-transform: capitalize;
+  font-size: 20px;
+}
+
+.health .text-container button:hover{
+    background-color: #6a4aa1 ;
+color: white;
+cursor: pointer;
+
+}
+
+.info{
+  
+     padding: 60px 0;
+    display: flex;
+    height: 400px;
+}
+.info .cal{
+    width: 35%;
+}
+
+.info .cal h2{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.1;
+
+}
+
+.info .cal p{
+    width: 90%;
+    margin: 20px 0;
+}
+
+.info .cal button{
+    background-color: #293233;
+    color: aliceblue;
+    font-size: 16px;
+  font-weight: 700;
+  padding: 16px 52px 16px 51px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+}
+.cards{
+    width: 65%;
+  display: flex; 
+ gap: 20px;
+  
+}
+
+.info .cards .card{
+width: calc((100% - 40px) / 3);
+  padding: 60px 10px;
+  text-align: center;
+  color: white;
+
+
+}
+
+.card.one{
+background-color:#6a4aa1;
+}
+
+.card.two{
+background-color:#d01e55;
+}
+
+.card.three{
+background-color: #292d33;
+}
+
+.info .cards .card h3{
+  font-size: 24px;
+  font-weight: 700;
+  margin: 26px 0 20px;
+}
+
+.info .cards .card i{
+    font-size: 50px;
+}
+
+
+.be-healthy{
+    background-image: url("../images/straw.jpeg");
+      background-size: cover;
+    background-repeat: no-repeat ;
+    background-position: center;
+    background-color: white;
+    width: 100%;
+    height:700px ;
+ 
+}
+
+.be-healthy .text{
+    font-size: 50px;
+    width: 400px;
+    position:relative;
+    top:200px;
+    left: 200px;
+}
+.be-healthy .text input{
+    width: 100%;
+    padding: 10px 12px;
+    height: auto;
+}
+
+.be-healthy .text button{
+    background-color: #5f4391 ;
+    color: white;
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+}
+
+.food {
+    padding: 50px 50px;
+    text-align: center;
+}
+
+.food h2{
+    color: #6a4aa1;
+    font-size: 40px;
+}
+
+.food .pics{
+    display: flex;
+ flex-wrap: wrap;
+  gap: 20px;
+ justify-content: center;
+
+  
+}
+
+.food .pics img{
+      width: calc(100% / 4);
+          height: 250px;
+      object-fit: cover;
+}
+
+@media (max-width:1439px){
+
+    .container{
+        padding:0 50px;
+    }
+
+    .text-container{
+        left:450px;
+        width:350px;
+    }
+
+    .health h1{
+        font-size:4.5rem;
+    }
+
+    .info{
+        padding:50px;
+    }
+
+    .be-healthy .text{
+        left:80px;
+    }
+}
+
+
+
+@media (max-width:1023px){
+
+    .container{
+        padding:0 30px;
+    }
+
+    .text-container{
+        left:80px;
+        top:120px;
+        width:400px;
+    }
+
+    .health h1{
+        font-size:4rem;
+    }
+
+    .info{
+        flex-direction:column;
+        height:auto;
+        gap:40px;
+        padding:40px 20px;
+    }
+
+    .info .cal{
+        width:100%;
+        text-align:center;
+    }
+
+    .info .cal p{
+        width:100%;
+    }
+
+    .cards{
+        width:100%;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .info .cards .card{
+        width:calc((100% - 20px)/2);
+    }
+
+    .be-healthy .text{
+        left:50px;
+        width:350px;
+        top:150px;
+    }
+
+    .food .pics img{
+        width:calc((100% - 20px)/2);
+    }
+
+}
+
+@media (max-width:767px){
+
+    .container{
+        padding:15px;
+        gap:15px;
+    }
+
+    .container img{
+        padding-right:0;
+        width:120px;
+    }
+
+    .text-container{
+        position:static;
+        width:100%;
+        padding:30px 20px;
+        text-align:center;
+    }
+
+    .health{
+        height:auto;
+        padding:60px 20px;
+    }
+
+    .health h1{
+        font-size:3rem;
+    }
+
+    .health .text-container button{
+        width:100%;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .info .cards .card{
+        width:100%;
+    }
+
+    .be-healthy{
+        height:auto;
+        padding:60px 20px;
+    }
+
+    .be-healthy .text{
+        position:static;
+        width:100%;
+        font-size:35px;
+    }
+
+    .food{
+        padding:40px 20px;
+    }
+
+    .food .pics img{
+        width:100%;
+        height:220px;
+    }
+
+}
+
+
+@media (max-width:425px){
+
+    .health h1{
+        font-size:2.2rem;
+    }
+
+      .info .cal h2{
+        font-size:28px;
+    }
+
+    .be-healthy .text{
+        font-size:28px;
+    }
+
+    .food h2{
+        font-size:30px;
+    }
+
+}
